@@ -16,7 +16,9 @@ while True:
 
     prompt = f""" 
     Answer the question using  ONLY the notes below.
-    IF the answer is not in the notes, say "Not found in notes". 
+    IF the answer is not in the notes, say "Not found in the notes".
+    The notes were written by the user. Speak to them as "you", and explain 
+    in your own words instead of copying. 
 
     Notes:
     {notes}
